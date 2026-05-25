@@ -1,0 +1,20 @@
+# Root-level Next.js prototype (not part of production build)
+node_modules/
+package.json
+package-lock.json
+server.js
+src/
+.next/
+
+# Client dev artifacts
+client/node_modules/
+
+# Server dev artifacts
+server/node_modules/
+
+# Git and local config
+.git/
+.gitignore
+*.log
+.env
+server/.env
